@@ -1,4 +1,5 @@
 >以下是Ardupilot官方原版的一些链接  
+个人的学习情况请转至另一个页面[G0]
 
 # Ardupilot links:
 
