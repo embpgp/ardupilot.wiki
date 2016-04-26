@@ -1,5 +1,5 @@
 >以下是Ardupilot官方原版的一些链接  
-个人的学习情况请转至另一个页面[G0](https://github.com/embpgp/ardupilot/wiki/Ardupilot%E5%AD%A6%E4%B9%A0%E6%83%85%E5%86%B5)
+个人的学习情况请转至另一个页面[G0](https://github.com/embpgp/ardupilot/wiki/Ardupilot%E5%AD%A6%E4%B9%A0)
 
 # Ardupilot links:
 
